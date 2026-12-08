@@ -2,7 +2,7 @@ Welcome!
 
 **Work App**
 - [ene](https://ene.kiui.moe): personal agent harness that I use for daily works.
-- [sshy](https://me.kiui.moe/sshy/) A deliberately tiny SSH terminal + tunnel manager.
+- [sshy](https://me.kiui.moe/sshy/): A deliberately tiny SSH terminal + tunnel manager.
 
 **Web App**
 - [Nonsense](https://kiui.moe/nonsense/#/): an online notebook app.
